@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2>CampusEvents</h2>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#events">Events</a>
+                <a href="#register">Register</a>
+                <a href="#mybookings">My Registrations</a>
+                <a href="#admin">Admin</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Welcome to Campus Events</h1>
+        <p>Discover exciting events, participate and make memories!</p>
+        <a href="#events" class="btn">Explore Events</a>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="container">
+        <h2>Upcoming Events</h2>
+
+        <div class="filters">
+            <input type="text" id="searchInput" placeholder="Search events...">
+
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="Technical">Technical</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Sports">Sports</option>
+                <option value="Workshop">Workshop</option>
+            </select>
+        </div>
+
+        <div id="eventList" class="event-grid"></div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="container">
+        <h2>Student Registration</h2>
+
+        <form id="registrationForm">
+            <label>Student Name</label>
+            <input type="text" id="studentName" required>
+
+            <label>Email Address</label>
+            <input type="email" id="studentEmail" required>
+
+            <label>USN / Student ID</label>
+            <input type="text" id="studentUSN" required>
+
+            <label>Select Event</label>
+            <select id="selectedEvent" required>
+                <option value="">Select an event</option>
+            </select>
+
+            <button type="submit" class="btn">Register Now</button>
+        </form>
+
+        <p id="registrationMessage"></p>
+    </section>
+
+    <!-- My Registrations -->
+    <section id="mybookings" class="container">
+        <h2>My Registrations</h2>
+        <div id="bookingList"></div>
+    </section>
+
+    <!-- Admin Section -->
+    <section id="admin" class="container">
+        <h2>Admin Dashboard</h2>
+
+        <form id="eventForm">
+            <label>Event Name</label>
+            <input type="text" id="eventName" required>
+
+            <label>Category</label>
+            <select id="eventCategory" required>
+                <option value="">Select Category</option>
+                <option value="Technical">Technical</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Sports">Sports</option>
+                <option value="Workshop">Workshop</option>
+            </select>
+
+            <label>Event Date</label>
+            <input type="date" id="eventDate" required>
+
+            <label>Event Venue</label>
+            <input type="text" id="eventVenue" required>
+
+            <label>Event Description</label>
+            <textarea id="eventDescription" required></textarea>
+
+            <button type="submit" class="btn">Add Event</button>
+        </form>
+
+        <h3>Manage Events</h3>
+        <div id="adminEventList"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 CampusEvents | College Event Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
